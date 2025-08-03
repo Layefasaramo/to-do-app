@@ -1,0 +1,17 @@
+## 🔐 Mock Login Details
+
+This app uses [JSONPlaceholder](https://jsonplaceholder.typicode.com/) (by Typicode) as a mock API. Since it doesn’t provide real authentication, we simulate login using a known user.
+
+### ✅ Use these credentials to "log in":
+
+- **Email:** `Sincere@april.biz`
+- **Password:** `anypassword` *(you can type anything)*
+
+> The app sends a GET request to `https://jsonplaceholder.typicode.com/users/1`. If that user is returned, login is considered successful and a dummy token is saved.
+
+---
+
+## 📝 Registration
+
+Registration in this app is for **demo only**. It displays a form and validates inputs locally, but does **not** send any data to a server.
+
